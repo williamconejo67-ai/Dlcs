@@ -88,7 +88,7 @@ Name_es_ES = Los Sims™ 4 Dinastías y Linajes
 
 [FP01]
 Name_en_US = The Sims™ 4 Holiday Celebration Pack
-Name_es_ES = The Sims™ 4 Pack Felices Fiestas
+Name_es_ES = Los Sims™ 4 Pack Felices Fiestas
 
 [GP01]
 Name_en_US = The Sims™ 4 Outdoor Retreat
