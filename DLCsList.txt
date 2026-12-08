@@ -212,103 +212,103 @@ Name_es_ES = Los Sims™ 4 Fenómenos Paranormales Pack de Accesorios
 
 [SP20]
 Name_en_US = The Sims™ 4 Throwback Fit Kit
-Name_es_ES = Los Sims™ 4 Moda Retro - Kit
+Name_es_ES = Los Sims™ 4 Moda Retro Kit
 
 [SP21]
 Name_en_US = The Sims™ 4 Country Kitchen Kit
-Name_es_ES = Los Sims™ 4 Cocina Campestre - Kit
+Name_es_ES = Los Sims™ 4 Cocina Campestre Kit
 
 [SP22]
 Name_en_US = The Sims™ 4 Bust the Dust Kit
-Name_es_ES = Los Sims™ 4 Zafarrancho de Limpieza - Kit
+Name_es_ES = Los Sims™ 4 Zafarrancho de Limpieza Kit
 
 [SP23]
 Name_en_US = The Sims™ 4 Courtyard Oasis Kit
-Name_es_ES = Los Sims™ 4 Oasis en el Patio - Kit
+Name_es_ES = Los Sims™ 4 Oasis en el Patio Kit
 
 [SP24]
 Name_en_US = The Sims™ 4 Fashion Street Kit
-Name_es_ES = Los Sims™ 4 Fashion Street -Kit
+Name_es_ES = Los Sims™ 4 Fashion Street Kit
 
 [SP25]
 Name_en_US = The Sims™ 4 Industrial Loft Kit
-Name_es_ES = Los Sims™ 4 Loft Industrial - Kit
+Name_es_ES = Los Sims™ 4 Loft Industrial Kit
 
 [SP26]
 Name_en_US = The Sims™ 4 Incheon Arrivals Kit
-Name_es_ES = Los Sims™ 4 Moda de Aeropuerto - Kit
+Name_es_ES = Los Sims™ 4 Moda de Aeropuerto Kit
 
 [SP28]
 Name_en_US = The Sims™ 4 Modern Menswear Kit
-Name_es_ES = Los Sims™ 4 Moda Masculina Moderna - Kit
+Name_es_ES = Los Sims™ 4 Moda Masculina Moderna Kit
 
 [SP29]
 Name_en_US = The Sims™ 4 Blooming Rooms Kit
-Name_es_ES = Los Sims™ 4 Decoración Vegetal - Kit
+Name_es_ES = Los Sims™ 4 Decoración Vegetal Kit
 
 [SP30]
 Name_en_US = The Sims™ 4 Carnaval Streetwear Kit
-Name_es_ES = Los Sims™ 4 Colores de Carnaval - Kit
+Name_es_ES = Los Sims™ 4 Colores de Carnaval Kit
 
 [SP31]
 Name_en_US = The Sims™ 4 Décor to the Max Kit
-Name_es_ES = Los Sims™ 4 Decoración Maximalista - Kit
+Name_es_ES = Los Sims™ 4 Decoración Maximalista Kit
 
 [SP32]
 Name_en_US = The Sims™ 4 Moonlight Chic Kit
-Name_es_ES = Los Sims™ 4 Noches Chic - Kit
+Name_es_ES = Los Sims™ 4 Noches Chic Kit
 
 [SP33]
 Name_en_US = The Sims™ 4 Little Campers Kit
-Name_es_ES = Los Sims™ 4 Minicampistas - Kit
+Name_es_ES = Los Sims™ 4 Minicampistas Kit
 
 [SP34]
 Name_en_US = The Sims™ 4 First Fits Kit
-Name_es_ES = Los Sims™ 4 Moda Mini - Kit
+Name_es_ES = Los Sims™ 4 Moda Mini Kit
 
 [SP35]
 Name_en_US = The Sims™ 4 Desert Luxe Kit
-Name_es_ES = Los Sims™ 4 Oasis de Lujo - Kit
+Name_es_ES = Los Sims™ 4 Oasis de Lujo Kit
 
 [SP36]
 Name_en_US = The Sims™ 4 Pastel Pop Kit
-Name_es_ES = Los Sims™ 4 Pastel Pop - Kit
+Name_es_ES = Los Sims™ 4 Pastel Pop Kit
 
 [SP37]
 Name_en_US = The Sims™ 4 Everyday Clutter Kit
-Name_es_ES = Los Sims™ 4 Desorden Decorativo - Kit
+Name_es_ES = Los Sims™ 4 Desorden Decorativo Kit
 
 [SP38]
 Name_en_US = The Sims™ 4 Simtimates Collection Kit
-Name_es_ES = Los Sims™ 4 Moda Íntima - Kit
+Name_es_ES = Los Sims™ 4 Moda Íntima Kit
 
 [SP39]
 Name_en_US = The Sims™ 4 Bathroom Clutter Kit
-Name_es_ES = Los Sims™ 4 Objetos para el Baño - Kit
+Name_es_ES = Los Sims™ 4 Objetos para el Baño Kit
 
 [SP40]
 Name_en_US = The Sims™ 4 Greenhouse Haven Kit
-Name_es_ES = Los Sims™ 4 Invernadero Idílico - Kit
+Name_es_ES = Los Sims™ 4 Invernadero Idílico Kit
 
 [SP41]
 Name_en_US = The Sims™ 4 Basement Treasures Kit
-Name_es_ES = Los Sims™ 4 Tesoros del Sótano - Kit
+Name_es_ES = Los Sims™ 4 Tesoros del Sótano Kit
 
 [SP42]
 Name_en_US = The Sims™ 4 Grunge Revival Kit
-Name_es_ES = Los Sims™ 4 Vuelta al Grunge - Kit
+Name_es_ES = Los Sims™ 4 Vuelta al Grunge Kit
 
 [SP43]
 Name_en_US = The Sims™ 4 Book Nook Kit
-Name_es_ES = Los Sims™ 4 Rincón de Lectura - Kit
+Name_es_ES = Los Sims™ 4 Rincón de Lectura Kit
 
 [SP44]
 Name_en_US = The Sims™ 4 Poolside Splash Kit
-Name_es_ES = Los Sims™ 4 ¡Al Agua, Patos! - Kit
+Name_es_ES = Los Sims™ 4 ¡Al Agua, Patos! Kit
 
 [SP45]
 Name_en_US = The Sims™ 4 Modern Luxe Kit
-Name_es_ES = Los Sims™ 4 Lujo Moderno - Kit
+Name_es_ES = Los Sims™ 4 Lujo Moderno Kit
 
 [SP46]
 Name_en_US = The Sims™ 4 Home Chef Hustle Stuff Pack
@@ -316,11 +316,11 @@ Name_es_ES = Los Sims™ 4 Chef de Casa Pack de Accesorios
 
 [SP47]
 Name_en_US = The Sims™ 4 Castle Estate Kit
-Name_es_ES = Los Sims™ 4 Castillo con Clase - Kit
+Name_es_ES = Los Sims™ 4 Castillo con Clase Kit
 
 [SP48]
 Name_en_US = The Sims™ 4 Goth Galore Kit
-Name_es_ES = Los Sims™ 4 Gusto Gótico - Kit
+Name_es_ES = Los Sims™ 4 Gusto Gótico Kit
 
 [SP49]
 Name_en_US = The Sims™ 4 Crystal Creations Stuff Pack
@@ -328,75 +328,75 @@ Name_es_ES = Los Sims™ 4 Creaciones Cristalinas Pack de Accesorios
 
 [SP50]
 Name_en_US = The Sims™ 4 Urban Homage Kit
-Name_es_ES = Los Sims™ 4 Homenaje Urbano - Kit
+Name_es_ES = Los Sims™ 4 Homenaje Urbano Kit
 
 [SP51]
 Name_en_US = The Sims™ 4 Party Essentials Kit
-Name_es_ES = Los Sims™ 4 Decoración Festiva - Kit
+Name_es_ES = Los Sims™ 4 Decoración Festiva Kit
 
 [SP52]
 Name_en_US = The Sims™ 4 Riviera Retreat Kit
-Name_es_ES = Los Sims™ 4 Retiro en la Riviera - Kit
+Name_es_ES = Los Sims™ 4 Retiro en la Riviera Kit
 
 [SP53]
 Name_en_US = The Sims™ 4 Cozy Bistro Kit
-Name_es_ES = Los Sims™ 4 Bistró Acogedor - Kit
+Name_es_ES = Los Sims™ 4 Bistró Acogedor Kit
 
 [SP54]
 Name_en_US = The Sims™ 4 Artist Studio Kit
-Name_es_ES = Los Sims™ 4 Estudio de Arte - Kit
+Name_es_ES = Los Sims™ 4 Estudio de Arte Kit
 
 [SP55]
 Name_en_US = The Sims™ 4 Storybook Nursery Kit
-Name_es_ES = Los Sims™ 4 Cuarto de Cuentos - Kit
+Name_es_ES = Los Sims™ 4 Cuarto de Cuentos Kit
 
 [SP56]
 Name_en_US = The Sims™ 4 Sweet Slumber Party Kit
-Name_es_ES = Los Sims™ 4 Fiesta de Pijamas - Kit
+Name_es_ES = Los Sims™ 4 Fiesta de Pijamas Kit
 
 [SP57]
 Name_en_US = The Sims™ 4 Cozy Kitsch Kit
-Name_es_ES = Los Sims™ 4 Caprichos Kitsch - Kit
+Name_es_ES = Los Sims™ 4 Caprichos Kitsch Kit
 
 [SP58]
 Name_en_US = The Sims™ 4 Comfy Gamer Kit
-Name_es_ES = Los Sims™ 4 Rincón Gamer - Kit
+Name_es_ES = Los Sims™ 4 Rincón Gamer Kit
 
 [SP59]
 Name_en_US = The Sims™ 4 Secret Sanctuary Kit
-Name_es_ES = Los Sims™ 4 Santuario Secreto - Kit
+Name_es_ES = Los Sims™ 4 Santuario Secreto Kit
 
 [SP60]
 Name_en_US = The Sims™ 4 Casanova Cave Kit
-Name_es_ES = Los Sims™ 4 Cuarto de Casanova - Kit
+Name_es_ES = Los Sims™ 4 Cuarto de Casanova Kit
 
 [SP61]
 Name_en_US = The Sims™ 4 Refined Living Room Kit
-Name_es_ES = Los Sims™ 4 Salón Sofisticado - Kit
+Name_es_ES = Los Sims™ 4 Salón Sofisticado Kit
 
 [SP62]
 Name_en_US = The Sims™ 4 Business Chic Kit
-Name_es_ES = Los Sims™ 4 Elegancia Ejecutiva - Kit
+Name_es_ES = Los Sims™ 4 Elegancia Ejecutiva Kit
 
 [SP63]
 Name_en_US = The Sims™ 4 Sleek Bathroom Kit
-Name_es_ES = Los Sims™ 4 Baño Elegante - Kit
+Name_es_ES = Los Sims™ 4 Baño Elegante Kit
 
 [SP64]
 Name_en_US = The Sims™ 4 Sweet Allure Kit
-Name_es_ES = Los Sims™ 4 Estilo Encantador - Kit
+Name_es_ES = Los Sims™ 4 Estilo Encantador Kit
 
 [SP65]
 Name_en_US = The Sims™ 4 Restoration Workshop Kit
-Name_es_ES = Los Sims™ 4 Taller de Restauración - Kit
+Name_es_ES = Los Sims™ 4 Taller de Restauración Kit
 
 [SP66]
 Name_en_US = The Sims™ 4 Golden Years Kit
-Name_es_ES = Los Sims™ 4 Años Dorados - Kit
+Name_es_ES = Los Sims™ 4 Años Dorados Kit
 
 [SP67]
 Name_en_US = The Sims™ 4 Kitchen Clutter Kit
-Name_es_ES = Los Sims™ 4 Menaje de Cocina - Kit
+Name_es_ES = Los Sims™ 4 Menaje de Cocina Kit
 
 [SP68]
 Name_en_US = The Sims™ 4 SpongeBobs Kids Room Kit
@@ -404,7 +404,7 @@ Name_es_ES = Los Sims™ 4 Kit Habitación Infantil de Bob Esponja
 
 [SP69]
 Name_en_US = The Sims™ 4 Autumn Apparel Kit
-Name_es_ES = Los Sims™ 4 Moda de Otoño - Kit
+Name_es_ES = Los Sims™ 4 Moda de Otoño Kit
 
 [SP70]
 Name_en_US = The Sims™ 4 SpongeBobs House Kit
@@ -412,23 +412,23 @@ Name_es_ES = Los Sims™ 4 Kit Casa de Bob Esponja
 
 [SP71]
 Name_en_US = The Sims™ 4 Grange Mudroom Kit
-Name_es_ES = Los Sims™ 4 Recibidor Rural - Kit
+Name_es_ES = Los Sims™ 4 Recibidor Rural Kit
 
 [SP72]
 Name_en_US = The Sims™ 4 Essential Glam Kit
-Name_es_ES = Los Sims™ 4 Maquillaje con Glamour - Kit
+Name_es_ES = Los Sims™ 4 Maquillaje con Glamour Kit
 
 [SP73]
 Name_en_US = The Sims™ 4 Modern Retreat Kit
-Name_es_ES = Los Sims™ 4 Retiro Moderno - Kit
+Name_es_ES = Los Sims™ 4 Retiro Moderno Kit
 
 [SP74]
 Name_en_US = The Sims™ 4 Garden to Table Kit
-Name_es_ES = Los Sims™ 4 De la Huerta a la Mesa - Kit
+Name_es_ES = Los Sims™ 4 De la Huerta a la Mesa Kit
 
 [SP75]
 Name_en_US = The Sims™ 4 Wonderland Playroom Kit
-Name_es_ES = Los Sims™ 4 Cuarto de las maravillas - Kit
+Name_es_ES = Los Sims™ 4 Cuarto de las maravillas Kit
 
 [SP76]
 Name_en_US = The Sims™ 4 Silver Screen Style Kit
@@ -460,16 +460,16 @@ Name_es_ES = Los Sims™ 4 Kit El patio de mi casa
 
 [SP83]
 Name_en_US = The Sims™ 4 Mean Girls Capsule Kit
-Name_es_ES = Los Sims™ 4 Estilo Mean Girls - Kit
+Name_es_ES = Los Sims™ 4 Estilo Mean Girls Kit
 
 [SP84]
 Name_en_US = The Sims™ 4 Clueless Capsule Kit
-Name_es_ES = Los Sims™ 4 Estilo Clueless - Kit
+Name_es_ES = Los Sims™ 4 Estilo Clueless Kit
 
 [SP85]
 Name_en_US = The Sims™ 4 Walk-In Closet Kit
-Name_es_ES =  Los Sims™ 4 Vestidor de Ensueño - Kit
+Name_es_ES =  Los Sims™ 4 Vestidor de Ensueño Kit
 
 [SP86]
 Name_en_US = The Sims™ 4 Writer's Room Kit
-Name_es_ES = Los Sims™ 4 Taller de Escritura - Kit
+Name_es_ES = Los Sims™ 4 Taller de Escritura Kit
