@@ -465,3 +465,11 @@ Name_es_ES = Los Sims™ 4 Estilo Mean Girls - Kit
 [SP84]
 Name_en_US = The Sims™ 4 Clueless Capsule Kit
 Name_es_ES = Los Sims™ 4 Estilo Clueless - Kit
+
+[SP85]
+Name_en_US = The Sims™ 4 Walk-In Closet Kit
+Name_es_ES =  Los Sims™ 4 Vestidor de Ensueño - Kit
+
+[SP86]
+Name_en_US = The Sims™ 4 Writer's Room Kit
+Name_es_ES = Los Sims™ 4 Taller de Escritura - Kit
